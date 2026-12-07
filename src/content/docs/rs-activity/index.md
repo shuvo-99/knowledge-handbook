@@ -27,7 +27,7 @@ The goal of these classes is to:
 | [Class 2](class-2/) | Linked List, Singly Linked List operations |
 | [Class 3](class-3/) | Stack, Stack problems |
 | [Class 4](class-4/) | Hashing, HashMap, LinkedHashMap, HashMap problems |
-| Class 5 | Coming soon |
+| [Class 5](class-5/) | Linear & binary search, Bubble, Selection & Insertion sort, Stable vs unstable |
 | Class 6 | Coming soon |
 
 ## How to use these notes
