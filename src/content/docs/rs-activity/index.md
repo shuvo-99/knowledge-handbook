@@ -28,7 +28,7 @@ The goal of these classes is to:
 | [Class 3](class-3/) | Stack, Stack problems |
 | [Class 4](class-4/) | Hashing, HashMap, LinkedHashMap, HashMap problems |
 | [Class 5](class-5/) | Linear & binary search, Bubble, Selection & Insertion sort, Stable vs unstable |
-| Class 6 | Coming soon |
+| [Class 6](class-6/) | Two pointers, LeetCode 88, 27 & 26 |
 
 ## How to use these notes
 
